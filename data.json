@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "1797261502020",
+      "username": "user1",
+      "password": "$2b$10$Ukd4IfVvbEccrEqd/.p8gen7dOiQ5PB4BuXaLVIvhR48Bd/QD5eGu",
+      "role": "user",
+      "createdAt": "2026-12-14T15:18:22.020Z"
+    },
+    {
+      "id": "1797261542192",
+      "username": "user2",
+      "password": "$2b$10$wL47vWRBpRZ.qYmxYx7f8.ADUeID1XyfRlYCnNT/eFLPSNEVP3oe6",
+      "role": "user",
+      "createdAt": "2026-12-14T15:19:02.192Z"
+    },
+    {
+      "id": "1797261674589",
+      "username": "user3",
+      "password": "$2b$10$VdvakxhpA5ZvEjzqTNZu0ulCrs4jBtobgCdf0OGvnVTjjrEvBfqGO",
+      "role": "user",
+      "createdAt": "2026-12-14T15:21:14.589Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1797261765476",
+      "title": "tugas 2",
+      "description": "tugas tugas",
+      "status": "selesai",
+      "userId": "1797261674589",
+      "createdAt": "2026-12-14T15:22:45.476Z",
+      "updatedAt": "2026-12-14T15:24:40.193Z"
+    }
+  ]
+}
